@@ -51,9 +51,19 @@ const markup = `<div class="read-progress" id="read-progress" aria-hidden="true"
         <p class="sec-lead">A <strong>harness</strong> controls how a model uses prompts, tools, skills, and persistent state. Click any panel in the interactive figures below to compare measurement paradigms.</p>
       </div>
 
+      <figure class="acad-figure original-figure" id="positioning-figure">
+        <div class="fig-frame">
+          <button type="button" class="fig-zoom-btn" aria-label="Enlarge AlphaDiana positioning figure" data-zoom-caption="Figure 1. A model, its harness, and its execution settings jointly shape agent behavior across macro (trajectory) and micro (component) evaluations.">
+            <img src="/img/release/alphadiana-motivation.png" alt="AlphaDiana positioning: models, harnesses, and macro and micro evaluation" width="3164" height="784" loading="lazy" decoding="async" />
+            <span class="zoom-badge">Enlarge figure ⤢</span>
+          </button>
+        </div>
+        <figcaption><strong>Figure 1 · Positioning.</strong> A model, its harness, and its execution settings jointly shape agent behavior across macro (trajectory) and micro (component) evaluations.</figcaption>
+      </figure>
+
       <div class="idiag-card">
         <div class="idiag-toolbar">
-          <span class="idiag-label">Figure 1 · How AlphaDiana measures agents</span>
+          <span class="idiag-label">Interactive guide · How AlphaDiana measures agents</span>
           <div class="idiag-hint"><span>Click a paradigm to inspect</span><button type="button" class="idiag-reset">Show all</button></div>
         </div>
         <div class="idiag-canvas">
@@ -96,9 +106,19 @@ const markup = `<div class="read-progress" id="read-progress" aria-hidden="true"
         </div>
       </div>
 
-      <div class="idiag-card" style="margin-top: 22px;">
+      <figure class="acad-figure original-figure" id="measurement-figure" style="margin-top: 28px;">
+        <div class="fig-frame">
+          <button type="button" class="fig-zoom-btn" aria-label="Enlarge execution and measurement overview" data-zoom-caption="Figure 2. Execution produces canonical traces and artifacts. Paper examples show benchmark scores, failure-label incidence, output-token usage, and tool-removal effects.">
+            <img src="/img/release/alphadiana-overview.png" alt="AlphaDiana execution and measurement overview, including benchmark scores, failure modes, output tokens, and tool ablations" width="3169" height="1607" loading="lazy" decoding="async" />
+            <span class="zoom-badge">Enlarge figure ⤢</span>
+          </button>
+        </div>
+        <figcaption><strong>Figure 2 · Execution and measurement.</strong> Execution produces canonical traces and artifacts. Paper examples show benchmark scores, failure-label incidence, output-token usage, and tool-removal effects.</figcaption>
+      </figure>
+
+      <div class="idiag-card">
         <div class="idiag-toolbar">
-          <span class="idiag-label">Figure 2 · Execution and measurement overview</span>
+          <span class="idiag-label">Interactive guide · Execution and measurement overview</span>
           <div class="idiag-hint"><span>Click any execution or analysis block</span><button type="button" class="idiag-reset">Show all</button></div>
         </div>
         <div class="idiag-canvas">
@@ -236,9 +256,19 @@ const markup = `<div class="read-progress" id="read-progress" aria-hidden="true"
         <p class="sec-lead">Click any architectural subsystem below to inspect how sessions, harnesses, sandboxes, and offline artifacts connect.</p>
       </div>
 
+      <figure class="acad-figure original-figure" id="architecture-figure">
+        <div class="fig-frame">
+          <button type="button" class="fig-zoom-btn" aria-label="Enlarge AlphaDiana system architecture" data-zoom-caption="Figure 3. The runner manages sessions and harnesses; saved evidence connects execution, scoring, and offline analysis.">
+            <img src="/img/release/alphadiana-system.png" alt="AlphaDiana system architecture: configuration, runner, session management, and artifact analysis" width="3015" height="984" loading="lazy" decoding="async" />
+            <span class="zoom-badge">Enlarge figure ⤢</span>
+          </button>
+        </div>
+        <figcaption><strong>Figure 3 · System architecture.</strong> The runner manages sessions and harnesses; saved evidence connects execution, scoring, and offline analysis.</figcaption>
+      </figure>
+
       <div class="idiag-card">
         <div class="idiag-toolbar">
-          <span class="idiag-label">Figure 3 · AlphaDiana system architecture</span>
+          <span class="idiag-label">Interactive guide · AlphaDiana system architecture</span>
           <div class="idiag-hint"><span>Click a subsystem to highlight</span><button type="button" class="idiag-reset">Show all</button></div>
         </div>
         <div class="idiag-canvas">
@@ -303,9 +333,19 @@ const markup = `<div class="read-progress" id="read-progress" aria-hidden="true"
         <p class="sec-lead">Click any component in the Functional API diagram below to highlight its corresponding lines in the Python example.</p>
       </div>
 
+      <figure class="acad-figure original-figure" id="interface-figure">
+        <div class="fig-frame">
+          <button type="button" class="fig-zoom-btn" aria-label="Enlarge AlphaDiana Python interface" data-zoom-caption="Figure 4. Component composition and analysis workflow. The interactive guide below highlights the corresponding lines in the Python example.">
+            <img src="/img/release/alphadiana-interface.png" alt="AlphaDiana functional Python interface: agent, dataset, scorer, runner, and analyzer" width="3060" height="1560" loading="lazy" decoding="async" />
+            <span class="zoom-badge">Enlarge figure ⤢</span>
+          </button>
+        </div>
+        <figcaption><strong>Figure 4 · Python interface.</strong> Component composition and analysis workflow. Use the interactive guide below to highlight the corresponding lines in the Python example.</figcaption>
+      </figure>
+
       <div class="idiag-card" data-sync-code="diana-api-code" style="margin-bottom: 18px;">
         <div class="idiag-toolbar">
-          <span class="idiag-label">Figure 4 · Python interface and code example</span>
+          <span class="idiag-label">Interactive guide · Python interface and code example</span>
           <div class="idiag-hint"><span>Click an API object to highlight code lines</span><button type="button" class="idiag-reset">Clear highlight</button></div>
         </div>
         <div class="idiag-canvas">
@@ -473,7 +513,9 @@ extensions/                # Optional Bio (alphadiana-bio) and Robotics (alphadi
   <div class="toast-host" id="toast-host" aria-live="polite"></div>
   <dialog class="zoom-dialog" id="fig-dialog" aria-label="Expanded research figure">
     <div class="dialog-top"><button type="button" class="dialog-close" id="fig-dialog-close">Close ×</button></div>
-    <img class="dialog-img" id="fig-dialog-img" alt="" />
+    <div class="dialog-media" id="fig-dialog-media" tabindex="0" role="region" aria-label="Scrollable research figure">
+      <img class="dialog-img" id="fig-dialog-img" alt="" />
+    </div>
     <p class="dialog-cap" id="fig-dialog-cap"></p>
   </dialog>`;
 export default markup;

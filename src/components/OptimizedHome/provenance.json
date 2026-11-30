@@ -3,5 +3,33 @@
   "input_html": "alphadiana-website.html",
   "input_html_sha256": "74724a6b897c02399384353d5d048a760b073cc976472e2bbccf1a665141a668",
   "pr_head": "ca8291270b441d03e85e13e0019305a9fa22ab47",
-  "images": []
+  "images": [],
+  "restored_original_figures": {
+    "source_repository": "https://github.com/tmlr-group/AlphaDiana",
+    "source_revision": "9eaeaf639e9a77db56d2ca398fabeaa47046cdba",
+    "website_source": "src/data/release.json",
+    "implementation": "Reuse the four existing release images without modifying their bytes; keep the interactive guides alongside them.",
+    "images": [
+      {
+        "file": "static/img/release/alphadiana-motivation.png",
+        "source": "docs/assets/alphadiana-motivation.png",
+        "sha256": "749c735d33d77f1453c4b6e3e714f40181baf29b9bedb7c6bfc19446b9f84997"
+      },
+      {
+        "file": "static/img/release/alphadiana-overview.png",
+        "source": "docs/assets/alphadiana-overview.png",
+        "sha256": "f795886e747e145500a1aa674b9b076584af667c5f74c2b74dd423a9406f63f8"
+      },
+      {
+        "file": "static/img/release/alphadiana-system.png",
+        "source": "docs/assets/alphadiana-system.png",
+        "sha256": "743724633a78558357b9fd052d6f461f0ab72873eb47c43bf95e9dea4142d111"
+      },
+      {
+        "file": "static/img/release/alphadiana-interface.png",
+        "source": "docs/assets/alphadiana-interface.png",
+        "sha256": "4fb93cab2e2d67a9cee2515d68a25fb0493f65da26097089dc862f7a17b3d257"
+      }
+    ]
+  }
 }

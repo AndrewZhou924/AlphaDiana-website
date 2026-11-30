@@ -15,3 +15,13 @@ Aligned macro/micro, native harness/sandbox/runner roles, offline comparisons, s
 ## Interface copy polish
 
 Removed forced uppercase from the current homepage labels, headings, table headers and diagram controls. Labels now use sentence case with tighter letter spacing; project names, technical acronyms, literal commands and formal citation titles retain their spelling. Introductory copy and interactive descriptions use shorter, more natural sentences. Result datasets, figure structure, links, anchors, code blocks and copied citations are unchanged. Typecheck, production build, desktop/mobile screenshots and the existing interaction checks passed; no uppercase text-transform remains in the current homepage. The historical comparison page is retained. This revision is intended for the existing review PR; no merge or production deployment is included.
+
+## Restore original Diana figures
+
+Restored the four original release figures to their corresponding sections: positioning, execution and measurement (including the original benchmark result panels), system architecture, and the Python interface. The existing interactive guides remain alongside them and use separate, unnumbered labels. Captions, alternative text, intrinsic dimensions, lazy loading, and keyboard-accessible enlargement are included. The enlargement control sits below the image so it cannot cover plotted values. Expanded figures support horizontal scrolling on phones.
+
+The four existing `static/img/release/` assets are reused byte-for-byte. Their pinned source revision, paths and SHA-256 hashes are recorded separately from the supplied HTML provenance. No images, data, examples, citations, link targets or historical-page content were changed.
+
+Validation: TypeScript and the production build passed. Chrome at 390/760/1024/1440 px passed the existing interaction and navigation checks, including all 19 diagram nodes, five tabs, API/code synchronization, clipboard success/failure and SPA cleanup. All four original images loaded with their expected intrinsic dimensions and correct section placement. Enlargement passed keyboard opening, Escape/button closing, focus restoration and phone keyboard scrolling; scroll position resets between figures. No runtime errors or page overflow were observed. Code blocks and link targets match the merged homepage; source image bytes match the existing tracked files. Desktop and phone screenshots were reviewed.
+
+PR #4 was already merged when this revision began. This follow-up starts from its merged main commit `1d4cba06b54665e79ae54fd17621e8e1739515dc` and is submitted for review without merging or changing deployment settings.
