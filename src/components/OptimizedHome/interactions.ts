@@ -137,6 +137,7 @@ export default function initializeHomepage(root: HTMLElement) {
         image.alt = zoom.getAttribute('data-zoom-caption') || source.alt;
         caption.textContent = image.alt;
         dialog.showModal();
+        find('#fig-dialog-media')?.scrollTo(0, 0);
       }
     }
   });
