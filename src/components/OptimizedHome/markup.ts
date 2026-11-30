@@ -210,7 +210,7 @@ const markup = `<div class="read-progress" id="read-progress" aria-hidden="true"
           <li><strong>Low entropy still accompanies errors:</strong> Post-tool token entropy can remain low even on incorrect trajectories, motivating execution-grounded failure diagnostics.</li>
           <li><strong>Shorter rollouts ≠ fewer output tokens per correct answer:</strong> Generating fewer output tokens per attempt does not automatically reduce output tokens per correct answer once accuracy is accounted for.</li>
         </ul>
-        <p class="sub-note">The paper’s memory findings concern the evaluated harnesses and protocols (<a href="https://arxiv.org/pdf/2610.20675v1#page=10" target="_blank" rel="noopener">Figures 13–14</a>). The capability table below describes the release’s configurable evaluation axes.</p>
+        <p class="sub-note"><a href="https://arxiv.org/pdf/2610.20675v1#page=10" target="_blank" rel="noopener">Figures 13–14</a> compare memory interventions across the evaluated harnesses and protocols. The table below lists configurable evaluation axes.</p>
       </div>
     </div>
   </section>

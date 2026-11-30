@@ -1,28 +1,24 @@
 # AlphaDiana website
 
-This repository contains the public, static website and documentation for
-[AlphaDiana](https://alphadiana.org). It does not contain the evaluation runtime,
-datasets, run artifacts, credentials, or the dashboard backend.
+Public website and documentation for [AlphaDiana](https://alphadiana.org/), built with Docusaurus 3.9.2 and React 19. The evaluation runtime lives in the [AlphaDiana repository](https://github.com/tmlr-group/AlphaDiana).
 
-## Published content
+## Content and sources
 
-Product wording, quick start and Python API examples follow
-[AlphaDiana-dev README at `5721533`](https://github.com/AndrewZhou924/AlphaDiana-dev/blob/5721533be9c1d66a2e37c6dadc99b0c6ce284c90/README.md),
-checked on 25 October 2026. `src/data/publication.ts` stores the shared citation; author order follows the arXiv v1 title page, correcting the README's differing position for Menghan Lu. The public `tmlr-group/AlphaDiana` README was
-also checked, but still differs; do not mix its old installation/API instructions
-with the development examples. Homepage GitHub and setup links name the matching
-development repository explicitly.
+| Content | Source record |
+| --- | --- |
+| Homepage wording, setup examples and release figures | [Public AlphaDiana release at `9eaeaf6`](https://github.com/tmlr-group/AlphaDiana/tree/9eaeaf639e9a77db56d2ca398fabeaa47046cdba), recorded in `release-sync.json` |
+| Imported documentation | [AlphaDiana-dev at `5721533`](https://github.com/AndrewZhou924/AlphaDiana-dev/tree/5721533be9c1d66a2e37c6dadc99b0c6ce284c90), with page hashes and editorial changes in `docs-sync.json` |
+| Published paper scores and findings | [arXiv:2610.20675v1](https://arxiv.org/abs/2610.20675v1), with figure and citation references in [PAPER-CONTENT-AUDIT.md](PAPER-CONTENT-AUDIT.md) |
 
-The public guides were synchronized against the same revision; `docs-sync.json` records source hashes and editorial exceptions. Onboarding follows the finalized README, with OpenCode CLI and Python alternatives. Companion-specific training integration guides are excluded. The older DirectLLM flow remains an explicitly labeled baseline. Dated validation notes describe historical checks, not current acceptance.
+Use each page's recorded source revision when updating its commands and API examples. The homepage supports OpenCode CLI and Python workflows; the documentation also includes the DirectLLM baseline.
 
-The scoreboard and study page retain [arXiv:2610.20675v1](https://arxiv.org/abs/2610.20675v1)
-results. All 72 answer-based scores come from Figure 5; interactive results and
-measurement limits are in `docs/paper.mdx`. The overview image in `static/img/readme/` is copied unchanged from the finalized README revision. Original published figures and provenance live
-in `static/img/paper/`. Do not replace paper scores with local recovery results.
+- `src/components/OptimizedHome/` contains the homepage and interactive guides.
+- `src/data/publication.ts` stores the shared paper links and citation, with author order from the arXiv v1 title page.
+- `docs/paper.mdx` presents the paper's results, including 72 answer-based scores from Figure 5.
+- `static/img/release/`, `static/img/readme/` and `static/img/paper/` retain the source figures.
+- `/p-preview/` and `/paper-preview` provide alternative page presentations.
 
-The homepage Dashboard section is removed pending team review. Existing dashboard
-reference documentation and assets remain available. Theme/template exploration
-is separate from this content update.
+Preserve source-specific scores, protocols, prerequisites and attribution when updating content. Validation records identify their checked revision and date.
 
 ## Local development
 
@@ -33,18 +29,19 @@ npm ci
 npm run start
 ```
 
-Before publishing a change, run:
+Validate and preview the production build:
 
 ```bash
 npm run typecheck
 npm run build
+npm run serve
 ```
 
 The production build is written to `build/`.
 
-## Cloudflare Pages
+## Deployment
 
-Use these project settings:
+Cloudflare Pages builds `main` for [alphadiana.org](https://alphadiana.org/). The Pages project is `alphadiana`.
 
 | Setting | Value |
 | --- | --- |
@@ -54,9 +51,7 @@ Use these project settings:
 | Root directory | `/` |
 | Environment variable | `NODE_VERSION=20` |
 
-After the first successful deployment, attach `alphadiana.org` in the Pages
-project's Custom domains settings. The response headers in `static/_headers`
-are copied into the production build for Cloudflare Pages.
+Response headers are maintained in `static/_headers` and copied into the production build.
 
 ## Publication boundary
 
@@ -64,11 +59,3 @@ Keep this repository limited to the files required to build the public site.
 Do not commit `.env` files, API keys, local run outputs, datasets, experiment
 artifacts, paper-review material, or backend services. Values shown in command
 examples must remain environment-variable placeholders rather than credentials.
-
-## Paper-page layout preview
-
-`/paper-preview` presents the same live homepage content in a research-paper layout, with a centered paper header, author list, compact resource links, section navigation and quieter figure presentation. The shared setup is expandable; both execution interfaces remain accessible. The default homepage and Docs routes remain available for comparison. See [design references](DESIGN-REFERENCES.md) for the template research and rationale.
-
-## Paper content audit
-
-The homepage and paper-facing Docs were checked against arXiv v1 on 25 October 2026. See `PAPER-CONTENT-AUDIT.md` for the checked claims, source locations, citation correction, and separation of paper protocols from runtime presets.
