@@ -1,0 +1,26 @@
+[
+  {
+    "project": "diana",
+    "variant": "P",
+    "font": "\"Apollo Manrope\", \"Segoe UI\", Arial, sans-serif",
+    "widths": [
+      390,
+      760,
+      1440
+    ],
+    "errors": [],
+    "images": 5
+  },
+  {
+    "project": "diana",
+    "variant": "A",
+    "font": "\"Apollo Newsreader\", Georgia, serif",
+    "widths": [
+      390,
+      760,
+      1440
+    ],
+    "errors": [],
+    "images": 5
+  }
+]

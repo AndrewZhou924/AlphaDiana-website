@@ -6,7 +6,7 @@ import { themes as prismThemes } from 'prism-react-renderer';
 const config: Config = {
   title: 'AlphaDiana',
   tagline: productTagline,
-  favicon: 'img/TMLR.ico',
+  favicon: 'img/brand/blue-arrow-logo.svg',
 
   future: {
     v4: true,
@@ -65,10 +65,10 @@ const config: Config = {
       title: 'AlphaDiana',
       logo: {
         alt: 'AlphaDiana Logo',
-        src: 'img/TMLR.png',
+        src: 'img/brand/blue-arrow-logo.svg',
       },
       items: [
-        { to: '/docs/intro', label: 'Docs', position: 'left' },
+        { href: 'https://github.com/tmlr-group/AlphaDiana/blob/9eaeaf639e9a77db56d2ca398fabeaa47046cdba/docs/README.md', label: 'Docs', position: 'left' },
         { href: paperUrl, label: 'Paper', position: 'left' },
         { href: codeUrl, label: 'GitHub', position: 'right' },
       ],

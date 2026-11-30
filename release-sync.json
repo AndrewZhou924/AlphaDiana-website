@@ -1,0 +1,11 @@
+{
+  "repository": "https://github.com/tmlr-group/AlphaDiana",
+  "commit": "9eaeaf639e9a77db56d2ca398fabeaa47046cdba",
+  "readme_sha256": "bbcde124d310b5990eff0f2a6072162697a2abf46448a5222c7716af1eeaa0d1",
+  "assets": [
+    "docs/assets/alphadiana-motivation.png",
+    "docs/assets/alphadiana-overview.png",
+    "docs/assets/alphadiana-interface.png",
+    "docs/assets/alphadiana-system.png"
+  ]
+}

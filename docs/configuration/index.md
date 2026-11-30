@@ -2,6 +2,12 @@
 sidebar_position: 1
 ---
 
+:::note Archived website guide
+This page describes an earlier release. For current installation, APIs and examples, use the [release documentation](https://github.com/tmlr-group/AlphaDiana/blob/9eaeaf639e9a77db56d2ca398fabeaa47046cdba/docs/README.md).
+:::
+
+
+
 # Configuration
 
 Every AlphaDiana experiment is described by a single YAML file with three required sections (`agent`, `data`, `scorer`), an optional `env` section, and top-level run controls (`run_id`, `max_concurrent`, `num_samples`, `output_dir`, `metadata`). The file is parsed into the `ExperimentConfig` dataclass and launched through the `alphadiana` CLI, where dotted `-o key.path=value` flags can override any field at the command line. This page is the orientation map: see [Config Schema](/docs/configuration/config-schema) for the core fields and [CLI and Overrides](/docs/configuration/cli-and-overrides) for command syntax and run-id conventions. `configs/schema.yaml` is an annotated core-shape reference; harness- and benchmark-specific pass-through keys live on their dedicated pages. Release configs are split into `configs/macro_runs/` for end-to-end benchmarks and `configs/micro_runs/` for tool, skill, and memory intervention presets. Published study conditions are described in [Evaluation Axes](/docs/concepts/evaluation-axes); check a preset against that protocol before calling it a reproduction.

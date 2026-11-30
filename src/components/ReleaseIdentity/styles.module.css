@@ -1,0 +1,437 @@
+@font-face {
+  font-family: "Apollo Manrope";
+  src: url("/fonts/manrope.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Apollo Newsreader";
+  src: url("/fonts/newsreader.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+}
+
+:global(body.celestial-preview) :global(.navbar) { display: none; }
+
+.site {
+  --paper: #fff;
+  --ink: #20252d;
+  --muted: #414955;
+  --accent: #a63236;
+  --line: #e4e6ea;
+  --wash: #faf7f7;
+  --night: #20252d;
+  --ifm-link-color: var(--accent);
+  --ifm-heading-color: var(--ink);
+  --ifm-font-color-base: var(--ink);
+  background: var(--paper);
+  color: var(--ink);
+  color-scheme: light;
+  font-family: "Apollo Manrope", "Segoe UI", Arial, sans-serif;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.75;
+}
+.site[data-project=diana] { --accent: #285ba6; --wash: #f6f8fc; }
+.site[data-project=hebe] { --accent: #07643e; --wash: #edf6f0; --glow: #d9ede1; }
+.site.identity[data-project=hebe] { --paper: #f7faf7; --ink: #1e3027; --muted: #40584b; --line: #d7e3da; }
+.featureGrid { margin: 0; }
+.featureGrid > div { display: grid; grid-template-columns: 230px 1fr; gap: 32px; padding: 22px 0; border-bottom: 1px solid var(--line); }
+.featureGrid dt { font-weight: 600; color: var(--accent); }
+.featureGrid dd { margin: 0; }
+.featureGrid dd a { text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 5px; }
+.resultSection article { margin-top: 52px; }
+.resultSection article > h3 { font-size: clamp(27px, 3vw, 34px); }
+.resourceLinks { display: flex; flex-wrap: wrap; gap: 14px 28px; }
+.resourceLinks a { color: var(--accent); text-decoration: underline; text-underline-offset: 4px; }
+.site .exampleNote { padding-top: 0; }
+@media (max-width: 680px) {
+  .featureGrid > div { grid-template-columns: 1fr; gap: 6px; padding: 18px 0; }
+}
+.site * { box-sizing: border-box; }
+.site a { color: inherit; text-decoration: none; }
+.site a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.site button, .site summary, .site a { touch-action: manipulation; }
+.site button { font: inherit; cursor: pointer; }
+.site button:focus-visible, .site a:focus-visible, .site summary:focus-visible {
+  outline: 3px solid var(--accent); outline-offset: 4px;
+}
+.site h1, .site h2, .site h3 { color: var(--ink); }
+.site section { scroll-margin-top: 24px; }
+.skip { position: absolute; left: 20px; top: -100px; padding: 12px; background: white; z-index: 100; }
+.skip:focus { top: 15px; }
+.preview {
+  background: #f4f5f7; border-bottom: 1px solid var(--line); color: var(--muted);
+  font-size: 11px; padding: 7px max(5%, calc((100% - 1120px) / 2));
+  display: flex; justify-content: space-between; gap: 16px;
+}
+.preview > div { display: flex; gap: 24px; }
+.preview a[aria-current=page] { color: var(--ink); font-weight: 600; }
+.header {
+  max-width: 1120px; margin: auto; min-height: 77px; display: flex;
+  align-items: center; justify-content: space-between; gap: 24px;
+  border-bottom: 1px solid var(--line);
+}
+.wordmark { font-family: "Apollo Newsreader", Georgia, serif; font-size: 29px; font-weight: 650; letter-spacing: -.7px; color: var(--accent) !important; }
+.header nav { display: flex; gap: 26px; font-size: 15px; }
+.headerPaper { font-size: 15px; border: 1px solid var(--line); border-radius: 5px; padding: 6px 18px; }
+.hero { max-width: 900px; margin: auto; padding: 56px 24px 38px; text-align: center; }
+.hero h1 { color: var(--accent); font-family: "Apollo Newsreader", Georgia, serif; font-optical-sizing: auto; font-size: clamp(56px, 7vw, 80px); font-weight: 650; letter-spacing: -2px; line-height: 1.12; margin: 0 0 14px; }
+.hero h2 { max-width: 820px; font-size: clamp(26px, 3vw, 36px); font-weight: 650; line-height: 1.25; letter-spacing: -1px; margin: 0 auto 19px; }
+.actions { margin-top: 28px; display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; }
+.actions a, .primary { display: inline-flex; justify-content: center; align-items: center; padding: 9px 22px; border-radius: 5px; font-size: 15px; font-weight: 650; border: 1px solid var(--line); background: white; }
+.primary { background: var(--accent) !important; border-color: var(--accent) !important; color: white !important; }
+.actions a:hover, .primary:hover { text-decoration: none; filter: brightness(.96); }
+.section { max-width: 1060px; margin: auto; padding: 66px 0; }
+.sectionHeading { margin-bottom: 24px; }
+.sectionHeading h2, .reading h2 { font-family: "Apollo Newsreader", Georgia, serif; font-optical-sizing: auto; font-size: 40px; line-height: 1.2; font-weight: 600; letter-spacing: -.9px; margin: 0; }
+.section[id=framework] { padding-top: 10px; }
+.section[id=framework] .sectionHeading { text-align: center; margin: 0 0 14px; }
+.section[id=framework] .sectionHeading h2 { font-size: 32px; letter-spacing: -.5px; }
+.intro { max-width: 870px; margin: 32px auto 0; text-align: left; color: var(--muted); font-size: 18px; line-height: 1.85; }
+.overviewFigure { margin: 0; }
+.overviewFigure > button { width: 100%; padding: 25px 24px 32px; border: 1px solid var(--line); background: #fff; border-radius: 6px; position: relative; display: block; }
+.overviewFigure img { width: 100%; height: auto; display: block; }
+.expand { position: absolute; right: 10px; bottom: 7px; color: #59616e; background: white; font-size: 10px; padding: 2px 6px; border-radius: 3px; }
+.overviewFigure figcaption, .caption { font-size: 14px !important; line-height: 1.65; color: var(--muted); margin-top: 13px; }
+.explore, .start, .reading { border-top: 1px solid var(--line); }
+.explorer { display: grid; grid-template-columns: 220px 1fr; gap: 54px; }
+.stageList button { display: flex; gap: 15px; align-items: center; text-align: left; border: 0; border-left: 2px solid transparent; padding: 15px 14px; width: 100%; background: transparent; color: var(--muted); }
+.stageList button[aria-pressed=true] { color: var(--accent); background: var(--wash); border-left-color: var(--accent); }
+.stageList button span { font-size: 11px; }
+.stageList strong { font-size: 18px; font-weight: 650; }
+.stageList button b { display: none; }
+.stagePanel { min-width: 0; }
+.smallLabel { font-size: 14px; line-height: 1.6; color: var(--accent); font-weight: 600; }
+.stagePanel h3 { font-size: 25px; font-weight: 600; letter-spacing: -.6px; margin: 8px 0 13px; }
+.stagePanel > p { font-size: 18px; line-height: 1.8; color: var(--muted); }
+.stageFigure { display: block; width: 100%; border: 1px solid var(--line); padding: 20px 20px 32px; background: white; border-radius: 6px; position: relative; }
+.stageFigure img { display: block; width: 100%; max-height: 390px; object-fit: contain; }
+.textLink { font-size: 15px; font-weight: 600; color: var(--accent) !important; display: inline-block; margin-top: 10px; text-decoration: underline !important; text-underline-offset: 4px; }
+.startGrid { display: grid; grid-template-columns: 260px 1fr; gap: 54px; }
+.startGrid > div { min-width: 0; }
+.startGrid > div > p { font-size: 17px; color: var(--muted); }
+.setup { margin-top: 25px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 17px 0; }
+.site summary { cursor: pointer; font-size: 15px; font-weight: 600; }
+.setup h3 { font-size: 14px; margin-top: 20px; }
+.setup pre { font-size: 10px !important; max-height: 320px; overflow: auto; }
+.codePanel { min-width: 0; background: var(--night); border-radius: 6px; overflow: hidden; color: #edf0f5; }
+.codeChoices { display: flex; flex-wrap: wrap; border-bottom: 1px solid #ffffff26; padding: 10px 15px; gap: 3px; }
+.codeChoices button { background: transparent; color: #bdc5d0; border: 0; padding: 9px 13px; border-radius: 3px; font-size: 14px; }
+.codeChoices button[aria-pressed=true] { background: #ffffff17; color: #fff; }
+.codeMeta { display: flex; justify-content: space-between; align-items: start; padding: 14px 25px 0; font-size: 10px; color: #bdc5d0; }
+.site pre { padding: 18px 25px; white-space: pre; overflow: auto; font: 14px/1.8 ui-monospace, SFMono-Regular, Consolas, monospace; max-height: 430px; margin: 0; background: transparent; color: inherit; border: 0; border-radius: 0; }
+.site code { background: transparent; color: inherit; border: 0; padding: 0; font: inherit; }
+.copyControl { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.copyControl button { border: 1px solid currentColor; border-radius: 3px; padding: 3px 8px; background: transparent; color: inherit; font-size: 10px; }
+.copyControl [role=status] { font-size: 10px; }
+.setup .copyControl { margin-top: 5px; }
+.setup pre { padding: 10px 0; }
+.reading { display: grid; grid-template-columns: 1fr 1fr; gap: 65px; }
+.reading h2 { margin-bottom: 20px; }
+.reading > div > p:not(.eyebrow) { color: var(--muted); font-size: 18px; line-height: 1.8; }
+.reading .primary { margin-top: 8px; }
+.paperCard { background: var(--wash); border: 1px solid var(--line); padding: 28px; border-radius: 6px; min-width: 0; }
+.paperCard h3 { font-size: 24px; font-weight: 650; line-height: 1.4; margin: 16px 0; }
+.paperCard details { border-top: 1px solid var(--line); padding: 15px 0; }
+.paperCard details p { font-size: 15px; line-height: 1.8; margin-top: 12px; }
+.paperCard pre { white-space: pre-wrap; overflow-wrap: anywhere; font-size: 12px; padding: 15px 0; }
+.paperCard .copyControl { margin-top: 12px; }
+.footer { background: #f7f8fa; border-top: 1px solid var(--line); padding: 35px max(5%, calc((100% - 1060px) / 2)); }
+.footerPair { display: flex; align-items: center; gap: 30px; font-size: 18px; }
+.footerPair strong { color: var(--accent); }
+.footerPair a { font-size: 14px; text-decoration: underline; text-underline-offset: 4px; }
+.footer p { color: var(--muted); font-size: 15px; max-width: 720px; margin: 16px 0; }
+.footerLinks { display: flex; flex-wrap: wrap; gap: 26px; font-size: 14px; margin-bottom: 22px; }
+.footer small { font-size: 12px; color: var(--muted); }
+.dialog { width: min(1300px, 94vw); max-height: 94vh; padding: 45px 24px 20px; border: 1px solid var(--line); border-radius: 8px; color: var(--ink); background: white; }
+.dialog::backdrop { background: #10182cbb; }
+.dialog img { width: 100%; max-height: 73vh; object-fit: contain; }
+.dialog p { font-size: 13px; margin: 20px 0 0; }
+.close { position: absolute; right: 18px; top: 10px; background: white; border: 1px solid #cbd6e6; border-radius: 3px; padding: 4px 12px; color: #243044; font-size: 12px !important; }
+@media (max-width: 1200px) {
+  .header { margin: 0 5%; }
+  .section { margin: 0 7%; }
+}
+@media (max-width: 760px) {
+  .preview { padding: 7px 5%; font-size: 10px; }
+  .preview > div { gap: 16px; }
+  .preview a:last-child { display: none; }
+  .header { min-height: 67px; gap: 15px; }
+  .header nav { display: none; }
+  .wordmark { font-size: 26px; }
+  .hero { padding: 38px 5% 28px; }
+  .hero h1 { font-size: clamp(42px, 11vw, 56px); white-space: nowrap; letter-spacing: -1.6px; }
+  .hero h2 { font-size: 27px; letter-spacing: -.7px; }
+  .actions { gap: 7px; }
+  .actions a { font-size: 13px; padding: 8px 12px; }
+  .section { margin: 0 5%; padding: 45px 0; }
+  .sectionHeading h2, .reading h2 { font-size: 34px; }
+  .intro { font-size: 16px; margin: 24px 0 0; }
+  .overviewFigure > button { padding: 12px 10px 28px; }
+  .explorer, .startGrid { grid-template-columns: 1fr; gap: 25px; }
+  .stageList { display: flex; flex-wrap: wrap; gap: 5px; }
+  .stageList button { width: auto; flex: 1; gap: 6px; padding: 10px 7px; border-left: 0; border-bottom: 2px solid transparent; }
+  .stageList button[aria-pressed=true] { border-bottom-color: var(--accent); }
+  .stageList button span { display: none; }
+  .stageList button strong { font-size: 13px; }
+  .stagePanel h3 { font-size: 23px; }
+  .codeChoices { padding: 8px; }
+  .codeChoices button { padding: 9px 10px; font-size: 11px; }
+  .site pre { font-size: 12px; padding: 15px; }
+  .codeMeta { padding: 12px 15px 0; }
+  .reading { grid-template-columns: 1fr; gap: 25px; }
+  .paperCard { padding: 22px; }
+  .footer { padding: 30px 5%; }
+  .footerLinks { gap: 20px; }
+  .dialog { padding: 45px 12px 15px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .site * { scroll-behavior: auto !important; transition: none !important; }
+}
+
+.demos { border-top: 1px solid var(--line); }
+.demoChoices { display: flex; flex-wrap: wrap; gap: 10px; margin: 26px 0; }
+.demoChoices button { border: 1px solid var(--line); background: white; padding: 10px 18px; border-radius: 5px; color: var(--ink); font-size: 15px; font-weight: 600; }
+.demoChoices button[aria-pressed=true] { border-color: var(--accent); color: var(--accent); background: var(--wash); }
+.demoPanel { border: 1px solid var(--line); border-radius: 7px; padding: 30px; background: var(--wash); min-width: 0; overflow-wrap: anywhere; }
+.demoPanel h3 { font-size: 22px; font-weight: 650; }
+.demoPanel p { font-size: 18px; line-height: 1.85; }
+.demoPanel :global(.katex) { font-size: 1.05em; }
+.demoPanel :global(.katex-display) { overflow-x: auto; }
+.playButton { background: var(--accent); color: white; border: 0; padding: 10px 20px; border-radius: 5px; font-size: 15px !important; font-weight: 650 !important; }
+.demoRecording { margin: 24px 0 0; }
+.demoRecording img { display: block; width: 100%; height: auto; border-radius: 4px; }
+.demoRecording figcaption { font-size: 14px; color: var(--muted); margin-top: 10px; }
+.contact a { text-decoration: underline; overflow-wrap: anywhere; }
+.paired {
+  --accent: #9d1a29;
+  --wash: #fff4f3;
+  --glow: #f7dfdf;
+  --ink: #14223c;
+  --night: #111d32;
+  background: radial-gradient(ellipse 850px 680px at 95% 100px, var(--glow), transparent), #fcfdff;
+}
+.paired[data-project=diana] { --accent: #063d7a; --wash: #f0f5fb; --glow: #dce7f2; }
+.paired .wordmark { display: inline-flex; align-items: center; gap: 12px; font-family: inherit; font-size: 26px; font-weight: 800; letter-spacing: -1px; }
+.navLogo { display: block; width: 42px; height: 40px; flex: none; mix-blend-mode: multiply; overflow: hidden; }
+.heroLogo { display: block; width: 94px; height: 84px; margin: 0 0 24px; mix-blend-mode: multiply; overflow: hidden; }
+.paired .hero {
+  max-width: 1200px; padding: 54px 40px 60px; text-align: left;
+  display: grid; grid-template-columns: 1.1fr 1fr; align-items: center; gap: 56px;
+}
+.paired .heroCopy, .heroTerminal { min-width: 0; }
+.paired .hero h1 {
+  font-family: inherit; font-size: clamp(38px, 4.2vw, 60px); line-height: 1.12;
+  font-weight: 800; letter-spacing: -2.5px; color: var(--ink); white-space: normal;
+  margin: 0 0 26px;
+}
+.heroLead { font-size: 18px; line-height: 1.8; color: var(--muted); margin: 0; }
+.paired .actions { justify-content: flex-start; margin-top: 30px; }
+.paired .actions a { border-radius: 9px; padding: 12px 20px; }
+.heroTerminal {
+  background: var(--night); color: #e6edf7; border: 1px solid #25334b;
+  border-radius: 16px; box-shadow: 0 22px 60px #142b5020; overflow: hidden;
+}
+.terminalTitle { padding: 15px 24px; border-bottom: 1px solid #ffffff24; font-size: 14px; color: #bacbe4; }
+.heroTerminal > div:nth-child(2) { background: transparent; margin: 0; box-shadow: none; border-radius: 0; }
+.heroTerminal pre { max-height: 490px; font-size: 13px; padding: 24px; white-space: pre-wrap; overflow-wrap: anywhere; }
+.heroTerminal code { white-space: inherit; }
+.heroTerminal > a { display: block; padding: 16px 24px; border-top: 1px solid #ffffff24; font-size: 14px; color: #bacbe4; }
+.componentCards { max-width: 1120px; margin: 0 auto 64px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.componentCards > a { display: block; border: 1px solid var(--line); border-radius: 12px; background: #fff; padding: 28px; }
+.componentCards > a:hover { text-decoration: none; border-color: var(--accent); }
+.componentCards h2 { font: 750 22px/1.3 "Apollo Manrope", sans-serif; color: var(--accent); margin-bottom: 14px; letter-spacing: -.5px; }
+.componentCards p { font-size: 16px; line-height: 1.7; color: var(--muted); margin: 0; }
+.paired .sectionHeading h2, .paired .reading h2 { font-family: inherit; font-weight: 750; letter-spacing: -1.3px; }
+.paired .overviewFigure > button, .paired .stageFigure, .paired .paperCard { border-radius: 12px; }
+
+/* Optional local identity study. The reviewed paired layout stays unchanged. */
+.identity { --ink: #242125; --muted: #555159; --line: #dfd9d5; --paper: #fcfaf7; background: var(--paper); }
+.identity[data-project=diana] { --ink: #202b38; --muted: #4d5b6c; --line: #d8e0e6; --paper: #f7fafc; background: var(--paper); }
+.identity .preview { background: transparent; font-size: 12px; }
+.identity .header { border-bottom: 0; min-height: 94px; }
+.identity .wordmark { font-size: 22px; letter-spacing: -.6px; }
+.identity .navLogo { width: 32px; height: 32px; }
+.identity .headerPaper { border-color: var(--accent); border-radius: 100px; padding: 7px 23px; color: var(--accent); }
+.identity .hero { display: block; max-width: 1120px; padding: 68px 35px 64px; text-align: center; }
+.brandLockup { display: flex; align-items: center; justify-content: center; gap: 28px; margin-bottom: 35px; }
+.identityLogo { width: 118px; height: 112px; overflow: hidden; mix-blend-mode: multiply; flex: none; }
+.identity .brandLockup h1 { font-family: 'Apollo Manrope', sans-serif; font-weight: 750; font-size: clamp(64px, 7.7vw, 96px); letter-spacing: -5px; color: var(--accent); margin: 0; line-height: 1.15; }
+.identity .identitySubtitle { font-family: 'Apollo Newsreader', Georgia, serif; font-weight: 500; font-size: clamp(34px, 4.3vw, 54px); letter-spacing: -1.6px; line-height: 1.12; max-width: 820px; margin: 0 auto 25px; text-wrap: balance; }
+.identity .heroLead { max-width: 735px; margin: auto; font-size: 18px; line-height: 1.75; text-wrap: pretty; }
+.identity .actions { justify-content: center; margin-top: 30px; gap: 12px; }
+.identity .actions a { border-radius: 100px; padding: 12px 28px; background: transparent; border-color: var(--line); }
+.identity .actions .primary { box-shadow: 0 5px 14px color-mix(in srgb, var(--accent) 15%, transparent); }
+.identity .componentCards { margin-bottom: 64px; gap: 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.identity .componentCards > a { background: transparent; border: 0; border-radius: 0; padding: 30px; }
+.identity .componentCards > a + a { border-left: 1px solid var(--line); }
+.identity .componentCards > a:hover { background: var(--wash); }
+.identity .componentCards h2 { font-family: 'Apollo Newsreader', Georgia, serif; font-size: 32px; font-weight: 550; letter-spacing: -.6px; margin-bottom: 12px; }
+.identity .componentCards p { font-size: 16px; line-height: 1.65; }
+.identity .sectionHeading h2, .identity .reading h2 { font-family: 'Apollo Newsreader', Georgia, serif; font-weight: 500; font-size: 44px; letter-spacing: -1px; }
+.identity .overviewFigure > button { border: 0; border-radius: 12px; padding: 32px 32px 38px; box-shadow: 0 12px 45px #19263308; }
+.identity .section { padding-top: 72px; padding-bottom: 72px; }
+.identity .section[id=framework] { padding-top: 0; }
+.identity .section[id=framework] .sectionHeading { text-align: left; margin-bottom: 28px; }
+.identity .stageList button[aria-pressed=true] { border-radius: 0 8px 8px 0; }
+.identity .paperCard { border-color: var(--line); background: transparent; }
+.identity .footer { background: transparent; }
+@media (max-width: 760px) {
+  .identity .header { min-height: 76px; }
+  .identity .wordmark { font-size: 20px; }
+  .identity .hero { padding: 45px 5% 44px; }
+  .identity .brandLockup { gap: 12px; margin-bottom: 26px; }
+  .identity .identityLogo { width: 65px; height: 65px; }
+  .identity .brandLockup h1 { font-size: clamp(34px, 8.8vw, 62px); letter-spacing: -2px; }
+  .identity .identitySubtitle { font-size: 36px; letter-spacing: -.8px; }
+  .identity .heroLead { font-size: 17px; }
+  .identity .actions a { padding: 10px 18px; }
+  .identity .componentCards { grid-template-columns: 1fr; margin-bottom: 40px; }
+  .identity .componentCards > a { padding: 23px 12px; }
+  .identity .componentCards > a + a { border-left: 0; border-top: 1px solid var(--line); }
+  .identity .componentCards h2 { font-size: 28px; }
+  .identity .section { padding-top: 45px; padding-bottom: 45px; }
+  .identity .sectionHeading h2, .identity .reading h2 { font-size: 36px; }
+}
+@media (max-width: 1200px) {
+  .componentCards { margin-left: 5%; margin-right: 5%; }
+}
+@media (max-width: 850px) {
+  .paired .wordmark { font-size: 23px; gap: 9px; }
+  .navLogo { width: 35px; height: 34px; }
+  .heroLogo { width: 76px; height: 70px; margin-bottom: 20px; }
+  .paired .hero { grid-template-columns: 1fr; padding: 45px 5%; gap: 35px; }
+  .paired .hero h1 { font-size: clamp(36px, 6vw, 52px); letter-spacing: -1.7px; }
+  .heroLead { font-size: 17px; }
+  .componentCards { grid-template-columns: 1fr; gap: 12px; margin-bottom: 40px; }
+  .componentCards > a { padding: 23px; }
+  .heroTerminal pre { font-size: 12px; padding: 20px; }
+  .paired .actions a { padding: 10px 14px; }
+}
+@media (max-width: 760px) {
+  .demoPanel { padding: 20px; }
+  .demoPanel p, .stagePanel > p { font-size: 16px; }
+  .demoChoices { gap: 7px; }
+  .demoChoices button { font-size: 13px; padding: 8px 12px; }
+}
+
+/* November review: Newsreader throughout prose; commands keep monospace.
+   Scoped after paired breakpoints so comparison routes remain unchanged. */
+.identity { font-family: 'Apollo Newsreader', Georgia, serif; font-size: 21px; font-weight: 450; font-optical-sizing: auto; line-height: 1.65; --muted: #464149; }
+.identity[data-project=diana] { --muted: #414e5d; }
+.identity h2, .identity h3 { font-family: inherit; font-weight: 550; }
+.identity .preview { font-size: 16px; line-height: 1.4; }
+.identity .header nav, .identity .headerPaper { font-size: 19px; }
+.identity .wordmark { padding: 8px; }
+.identity .navLogo { width: 38px; height: 38px; }
+.identity .hero { padding-top: 44px; }
+.identity .actions a, .identity .primary { font-size: 19px; font-weight: 550; }
+.identity .componentCards p { font-size: 20px; line-height: 1.55; }
+.identity .intro, .identity .stagePanel > p, .identity .demoPanel p,
+.identity .startGrid > div > p, .identity .showcase > p { font-size: 21px; line-height: 1.65; color: var(--ink); }
+.identity .intro { max-width: 820px; }
+.identity .stagePanel h3, .identity .paperCard h3 { font-size: 30px; line-height: 1.25; }
+.identity .stageList strong { font-size: 23px; font-weight: 550; }
+.identity .stageList button span { display: none; }
+.identity .caption, .identity .overviewFigure figcaption { font-size: 18px !important; line-height: 1.5; }
+.identity .textLink, .identity summary, .identity .setup h3,
+.identity .demoChoices button, .identity .codeChoices button,
+.identity .paperCard details p, .identity .footer p { font-size: 19px; }
+.identity .expand { font-size: 16px; }
+.identity .smallLabel, .identity .footerLinks, .identity .footerPair a,
+.identity .footer small, .identity .demoRecording figcaption { font-size: 17px; }
+.identity .copyControl button, .identity .copyControl [role=status],
+.identity .codeMeta, .identity .dialog p { font-size: 16px; }
+.identity .playButton { font-size: 19px !important; }
+.identity .setup pre { font-size: 13px !important; }
+.identity .showcase { border-top: 1px solid var(--line); }
+.showcase > img, .showcase > video { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 12px; background: white; }
+.showcase details { margin-top: 18px; }
+.identity .codePanel { background: #1e1e1e; color: #d4d4d4; border: 1px solid #3c3c3c; }
+.identity .codeChoices { background: #252526; border-bottom-color: #3c3c3c; }
+.identity .codeChoices button { color: #c5c5c5; }
+.identity .codeChoices button[aria-pressed=true] { color: #fff; background: #37373d; }
+/* VS Code Dark+ palette, scoped to preview code only. Prism's token styles are
+   inline, so these overrides intentionally take precedence in this wrapper. */
+.editorCode { min-width: 0; margin-top: 12px; border-radius: 6px; overflow: hidden; }
+.paired .editorCode pre { background: #1e1e1e !important; color: #d4d4d4 !important; }
+.codePanel > .editorCode { margin: 0; border-radius: 0; }
+.editorCode :global(.theme-code-block) { --prism-color: #d4d4d4 !important; --prism-background-color: #1e1e1e !important; background: #1e1e1e; color: #d4d4d4; margin: 0; box-shadow: none; }
+.identity .editorCode pre { font: 14px/1.75 ui-monospace, SFMono-Regular, Consolas, monospace !important; background: #1e1e1e !important; color: #d4d4d4 !important; padding: 18px 22px; white-space: pre; overflow: auto; max-height: 520px; }
+.identity .editorCode pre code { font: inherit; padding: 0; }
+.editorCode :global(.token) { color: #d4d4d4 !important; font-style: normal !important; }
+.editorCode :global(.token.comment), .editorCode :global(.token.prolog) { color: #6a9955 !important; }
+.editorCode :global(.token.keyword), .editorCode :global(.token.builtin), .editorCode :global(.token.boolean), .editorCode :global(.token.important) { color: #569cd6 !important; }
+.editorCode :global(.token.string), .editorCode :global(.token.char), .editorCode :global(.token.attr-value) { color: #ce9178 !important; }
+.editorCode :global(.token.number) { color: #b5cea8 !important; }
+.editorCode :global(.token.function), .editorCode :global(.token.function-name) { color: #dcdcaa !important; }
+.editorCode :global(.token.class-name), .editorCode :global(.token.type) { color: #4ec9b0 !important; }
+.editorCode :global(.token.variable), .editorCode :global(.token.parameter), .editorCode :global(.token.property), .editorCode :global(.token.attr-name) { color: #9cdcfe !important; }
+.editorCode button { opacity: 1 !important; background: #2d2d30 !important; color: #d4d4d4 !important; border-color: #666 !important; }
+/* Separate interaction study. None of these rules apply to the typography route. */
+.interactive { --paper: #faf7f1; --line: #ded7cc; }
+.interactive[data-project=diana] { --paper: #f3f7fb; --line: #d6e0eb; }
+.interactive .header { position: sticky; top: 0; z-index: 10; min-height: 78px; padding: 0 20px; border: 1px solid var(--line); border-top: 0; border-radius: 0 0 16px 16px; background: color-mix(in srgb, var(--paper) 93%, transparent); backdrop-filter: blur(16px); }
+.interactive .preview { border-bottom: 0; }
+.interactive .header nav a { position: relative; }
+.interactive .header nav a::after { content: ''; position: absolute; bottom: -4px; left: 0; width: 100%; height: 1px; background: var(--accent); transform: scaleX(0); transform-origin: left; transition: transform .2s; }
+.interactive .header nav a:hover { text-decoration: none; }
+.interactive .header nav a:hover::after, .interactive .header nav a:focus-visible::after { transform: scaleX(1); }
+.interactive section { scroll-margin-top: 100px; }
+.interactive .section { max-width: 1120px; }
+.interactive .section[data-entered=true] { animation: sectionArrive .55s ease-out both; }
+.interactive .sectionHeading h2 { font-size: clamp(38px, 4.4vw, 56px); }
+.interactive .overviewFigure > button { border: 1px solid var(--line); transition: box-shadow .25s, transform .25s; }
+.interactive .overviewFigure > button:hover { transform: translateY(-4px); box-shadow: 0 16px 40px #19263312; }
+.interactive .intro { margin: 36px 0 0 auto; max-width: 760px; }
+.interactive .explorer { grid-template-columns: 250px 1fr; gap: 60px; align-items: start; }
+.interactive .stageList { position: sticky; top: 115px; }
+.interactive .stageList button { border: 0; border-bottom: 1px solid var(--line); padding: 22px 14px; transition: background .2s, color .2s; }
+.interactive .stageList button strong { font-size: 30px; font-weight: 450; }
+.interactive .stageList button b { display: inline; margin-left: auto; font-size: 23px; font-weight: 400; }
+.interactive .stageList button[aria-pressed=true] { background: var(--accent); color: white; border-radius: 8px; }
+.interactive .stagePanel { padding: 30px; background: white; border: 1px solid var(--line); border-radius: 16px; }
+.interactive .stageFigure { padding: 0 0 25px; border: 0; }
+.interactive .stagePanel h3 { font-size: 35px; }
+.interactive .demoChoices button, .interactive .playButton { transition: transform .2s, background .2s; }
+.interactive .demoChoices button:hover, .interactive .playButton:hover { transform: translateY(-2px); }
+.interactive .demoPanel { background: white; border-radius: 16px; }
+.interactive .startGrid { grid-template-columns: 280px 1fr; gap: 50px; }
+.interactive .codePanel { box-shadow: 0 18px 50px #19263318; }
+.readProgress { position: fixed; top: 0; left: 0; height: 3px; width: var(--read-progress, 0%); background: var(--accent); z-index: 20; pointer-events: none; }
+@keyframes sectionArrive { from { transform: translateY(18px); } to { transform: translateY(0); } }
+@media (max-width: 850px) {
+  .interactive .explorer, .interactive .startGrid { grid-template-columns: 1fr; gap: 25px; }
+  .interactive .stageList { position: static; display: flex; gap: 6px; flex-wrap: wrap; }
+  .interactive .stageList button { width: auto; flex: 1; padding: 14px 10px; }
+  .interactive .stageList button strong { font-size: 22px; }
+  .interactive .stageList button b { display: none; }
+  .interactive .stagePanel { padding: 22px; }
+}
+@media (max-width: 760px) {
+  .identity .preview { flex-wrap: wrap; row-gap: 5px; }
+  .identity .preview a:last-child { display: inline; }
+  .identity .preview > div { gap: 15px; }
+  .interactive .header { min-height: 66px; }
+  .interactive .stagePanel h3 { font-size: 29px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .interactive *, .interactive *::after { animation: none !important; transition: none !important; }
+}
+@media (max-width: 850px) {
+  .identity .brandLockup h1 { font-size: clamp(34px, 8.8vw, 62px); letter-spacing: -2px; }
+  .identity .componentCards > a + a { border-left: 0; border-top: 1px solid var(--line); }
+}
+@media (max-width: 760px) {
+  .identity { font-size: 20px; }
+  .identity .preview { font-size: 15px; }
+  .identity .hero { padding: 30px 5% 44px; }
+  .identity .actions a { padding: 10px 15px; font-size: 18px; }
+  .identity .intro, .identity .stagePanel > p, .identity .demoPanel p { font-size: 20px; }
+  .identity .stageList strong { font-size: 19px; }
+  .identity .stagePanel h3, .identity .paperCard h3 { font-size: 27px; }
+  .identity .demoChoices button, .identity .codeChoices button { font-size: 17px; }
+}
