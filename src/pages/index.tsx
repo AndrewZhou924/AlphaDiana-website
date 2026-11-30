@@ -1,8 +1,8 @@
 import React from 'react';
-import ReleaseIdentity from '../components/ReleaseIdentity';
-import release from '../data/release.json';
-// Keep the historical paper-preview route working with the current release.
+import OptimizedHome from '../components/OptimizedHome';
+
+// Preserve the historical paper-preview entry point.
 export function ResearchHome({paperLayout = false}: {paperLayout?: boolean}) {
-  return <ReleaseIdentity release={release} project="diana" variant="P"/>;
+  return <OptimizedHome/>;
 }
 export default ResearchHome;

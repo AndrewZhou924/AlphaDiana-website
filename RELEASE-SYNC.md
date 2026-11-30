@@ -1,9 +1,7 @@
-# Release website: P layout
+# Website content and presentation
 
-The main homepage uses the approved P layout: a split title/code hero, restrained brand color, original SVG logo, and rounded content panels. A is a separate typography proposal for review, not the default homepage.
+The default homepage now integrates the user-authored HTML in `src/components/OptimizedHome/`. `markup.ts` contains its readable HTML/SVG; `styles.css` isolates the supplied styling; `interactions.ts` manages browser behavior and route cleanup. See `A-REVIEW.md` and `provenance.json` for the source and scope.
 
-Content and unchanged figures follow the pinned public release README recorded in release-sync.json. Relative documentation links resolve against that exact revision. Existing website documentation remains clearly archived; this is not a full migration of all old guides. No model experiments were run.
+`src/data/release.json` and `release-sync.json` retain the original pinned release snapshot used by `/p-preview/`. P is a historical comparison, while the optimized homepage includes the user's revised explanations and interactive diagrams. Existing archived guides and original source figures remain available.
 
-The layout reuses the existing project-owned Docusaurus paired template. It is not a new framework or an imported third-party theme. Homepage content lives in src/data/release.json; shared presentation lives in src/components/ReleaseIdentity. Keep the official SVG assets and their provenance.
-
-Validation: npm run typecheck and npm run build; browser review checks code blocks against README, image loading/enlargement, no runtime errors, and 390/760/1440 px layouts. Preview-only routes and local comparison controls are excluded from publication.
+No model experiments or hosting configuration changes are included. Keep this proposal in its review PR until design review is complete.

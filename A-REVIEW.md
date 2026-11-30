@@ -1,0 +1,17 @@
+# Optimized homepage integration
+
+The local `diana` homepage integrates the user-supplied `alphadiana-website.html` from `alpha-three-websites.zip`, on PR head `ca8291270b441d03e85e13e0019305a9fa22ab47`. Layout, diagrams, examples and compressed figures follow that file. Input and image hashes are recorded in `src/components/OptimizedHome/provenance.json`.
+
+The page remains part of the existing Docusaurus app. Markup is server-rendered from `markup.ts`; styles are scoped to the homepage, and interaction listeners/observers are removed when leaving it. No new runtime dependency is introduced. `/p-preview/` retains the original P implementation and content; it is a historical comparison, not a synchronized copy of the optimized homepage.
+
+Restores the OpenCode Podman prerequisite, states the judge=True condition for action/failure annotations, and limits snapshots to supported verifiers. API diagram selection reveals the corresponding code tab. Clipboard controls report success only after copying succeeds and give an explicit failure message otherwise. No model experiments or deployment configuration changes are included.
+
+Local validation (2026-11-30): `npm run typecheck`, `npm run build`, and `git diff --check` passed. Chrome checks cover 390/760/1024/1440 px, all interactive diagram nodes and code tabs, copy success/failure, figure dialogs where present, fragment links, duplicate IDs, and two SPA round trips through `/p-preview/`. No browser runtime errors or viewport overflow were observed. Desktop and phone screenshots were compared with the supplied HTML; the hero geometry and typography match. P remains noindex and its source is unchanged. Other browser engines and model execution were not tested. Validation preceded submission to the existing review PR. No merge or production deployment is included.
+
+## Language, logic, results and navigation consistency review
+
+Aligned macro/micro, native harness/sandbox/runner roles, offline comparisons, session reuse and output-token efficiency; retained paper-supported memory findings with a direct figure citation. Project navigation consistently uses the three website origins, while explicit GitHub links keep repository targets. Wrapped code-tab indicators follow the active tab geometry; the Apollo/Hebe mobile flow arrows retain their downward direction after selection. The current local typecheck, production build and browser regression checks passed. The initial input comparison above describes the original integration; later label/content changes are intentional and recorded in the consistency review. AlphaHebe HTTPS availability and the external Diana memory-documentation conflict remain external follow-ups. No remote publication was performed.
+
+## Interface copy polish
+
+Removed forced uppercase from the current homepage labels, headings, table headers and diagram controls. Labels now use sentence case with tighter letter spacing; project names, technical acronyms, literal commands and formal citation titles retain their spelling. Introductory copy and interactive descriptions use shorter, more natural sentences. Result datasets, figure structure, links, anchors, code blocks and copied citations are unchanged. Typecheck, production build, desktop/mobile screenshots and the existing interaction checks passed; no uppercase text-transform remains in the current homepage. The historical comparison page is retained. This revision is intended for the existing review PR; no merge or production deployment is included.
