@@ -6,7 +6,7 @@ import { themes as prismThemes } from 'prism-react-renderer';
 const config: Config = {
   title: 'AlphaDiana',
   tagline: productTagline,
-  favicon: 'img/brand/blue-arrow-logo.png',
+  favicon: 'img/brand/blue-arrow-logo-transparent.png',
 
   future: {
     v4: true,
