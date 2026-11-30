@@ -1,0 +1,27 @@
+.content { min-width: 0; }
+:global([data-variant=P]) .content { font-size: 18px; }
+:global([data-variant=P]) .section { background: #ffffff80; border-radius: 14px; margin-top: 24px; margin-bottom: 24px; border: 1px solid var(--line); padding: 40px 32px; }
+.section { border-top: 1px solid var(--line); }
+.section:first-child { border-top: 0; padding-top: 12px; }
+.section p, .section li { font: inherit; line-height: 1.65; }
+.section h3 { margin: 38px 0 18px; font-size: 30px; line-height: 1.25; }
+.section h4 { margin: 26px 0 14px; font-size: 24px; }
+.section a { color: var(--accent); text-underline-offset: 4px; }
+.section img { max-width: 100%; height: auto; }
+.figure { display: block; margin: 30px auto; cursor: zoom-in; border-radius: 8px; }
+.figure:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+.tableScroll { overflow-x: auto; max-width: 100%; margin: 28px 0; }
+.tableScroll table { display: table; width: 100%; margin: 0; font-size: 19px; border-collapse: collapse; }
+.tableScroll th, .tableScroll td { padding: 16px 20px; border: 0; border-bottom: 1px solid var(--line); }
+.tableScroll th { color: var(--accent); font-weight: 600; text-align: left; }
+.tableScroll tr { background: transparent; border: 0; }
+.section details { border: 1px solid var(--line); border-radius: 10px; padding: 18px 22px; margin: 24px 0; }
+.section summary { cursor: pointer; font-size: 21px; font-weight: 550; color: var(--accent); }
+.section details[open] summary { margin-bottom: 20px; }
+.section :not(pre) > code { font-size: .75em; overflow-wrap: anywhere; }
+.section :global(.theme-code-block) code { overflow-wrap: normal; }
+.section :global(.theme-code-block) { margin: 20px 0; }
+@media(max-width: 700px) {
+  .tableScroll table { font-size: 18px; min-width: 520px; }
+  .section h3 { font-size: 27px; }
+}
