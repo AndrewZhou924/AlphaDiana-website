@@ -68,7 +68,7 @@ const config: Config = {
         src: 'img/TMLR.png',
       },
       items: [
-        { to: '/docs/intro', label: 'Docs', position: 'left' },
+        { href: 'https://github.com/tmlr-group/AlphaDiana/blob/9eaeaf639e9a77db56d2ca398fabeaa47046cdba/docs/README.md', label: 'Docs', position: 'left' },
         { href: paperUrl, label: 'Paper', position: 'left' },
         { href: codeUrl, label: 'GitHub', position: 'right' },
       ],

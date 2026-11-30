@@ -2,6 +2,12 @@
 sidebar_position: 1
 ---
 
+:::note Archived website guide
+This page describes an earlier release. For current installation, APIs and examples, use the [release documentation](https://github.com/tmlr-group/AlphaDiana/blob/9eaeaf639e9a77db56d2ca398fabeaa47046cdba/docs/README.md).
+:::
+
+
+
 # Benchmarks Overview
 
 A benchmark in AlphaDiana is a self-registering loader that turns a dataset into a list of `BenchmarkTask` objects. The runner resolves the loader by name, calls its `load_tasks(config)`, and feeds each task to the selected harness and scorer. This page covers the task data model, the registered benchmark names and their default scorers, how a benchmark is selected from config, and the smoke vs full convention. Per-benchmark detail lives in the sibling pages linked below.

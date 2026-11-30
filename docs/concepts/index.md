@@ -2,6 +2,12 @@
 sidebar_position: 1
 ---
 
+:::note Archived website guide
+This page describes an earlier release. For current installation, APIs and examples, use the [release documentation](https://github.com/tmlr-group/AlphaDiana/blob/9eaeaf639e9a77db56d2ca398fabeaa47046cdba/docs/README.md).
+:::
+
+
+
 # Concepts & Design
 
 Reasoning performance in an agent system depends on more than the base model. It is also shaped by the harness that wraps the model, the tool interface and execution environment, and the evaluation protocol. AlphaDiana treats the *harness* as a first-class variable: the same model can score very differently under a single-turn baseline, a multi-turn tool-using agent, or a CLI agent with persistent memory. These pages explain the design that makes those comparisons fair and reproducible.

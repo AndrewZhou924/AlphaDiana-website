@@ -2,6 +2,12 @@
 sidebar_position: 5
 ---
 
+:::note Archived website guide
+This page describes an earlier release. For current installation, APIs and examples, use the [release documentation](https://github.com/tmlr-group/AlphaDiana/blob/9eaeaf639e9a77db56d2ca398fabeaa47046cdba/docs/README.md).
+:::
+
+
+
 # ZeroClaw
 
 The generic `zeroclaw` harness runs the stock Rust `zeroclaw agent` CLI inside a live container/sandbox session. It also supports the current Podman runtime backend. The normal generic path is sandbox-only: `sandbox: null` without a configured runtime manager is not a local host mode and raises before execution.

@@ -2,6 +2,12 @@
 sidebar_position: 1
 ---
 
+:::note Archived website guide
+This page describes an earlier release. For current installation, APIs and examples, use the [release documentation](https://github.com/tmlr-group/AlphaDiana/blob/9eaeaf639e9a77db56d2ca398fabeaa47046cdba/docs/README.md).
+:::
+
+
+
 # Contributing
 
 AlphaDiana is extended at three points: you can **add a benchmark** (a new task source), **add a harness** (a new way to run an agent over a task), or **add a scorer** (a new way to grade an answer). All three follow the same wiring pattern, so once you understand one you understand the others.

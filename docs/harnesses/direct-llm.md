@@ -2,6 +2,12 @@
 sidebar_position: 2
 ---
 
+:::note Archived website guide
+This page describes an earlier release. For current installation, APIs and examples, use the [release documentation](https://github.com/tmlr-group/AlphaDiana/blob/9eaeaf639e9a77db56d2ca398fabeaa47046cdba/docs/README.md).
+:::
+
+
+
 # direct_llm (Baseline)
 
 `DirectLLMAgent` in `alphadiana/harness/direct_llm/agent.py` calls an OpenAI-compatible provider directly. It is the baseline for measuring provider/model behavior without a separate agent CLI or harness tool loop.

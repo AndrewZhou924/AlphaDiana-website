@@ -2,6 +2,12 @@
 sidebar_position: 4
 ---
 
+:::note Archived website guide
+This page describes an earlier release. For current installation, APIs and examples, use the [release documentation](https://github.com/tmlr-group/AlphaDiana/blob/9eaeaf639e9a77db56d2ca398fabeaa47046cdba/docs/README.md).
+:::
+
+
+
 # Isolation & Fairness
 
 AlphaDiana compares harnesses ([`direct_llm`](/docs/harnesses/direct-llm), [`zeroclaw`](/docs/harnesses/zeroclaw), [`opencode`](/docs/harnesses/opencode), [`openclaw`](/docs/harnesses/openclaw)) on the same benchmarks. For comparisons that permit tools or filesystem side effects, tasks should run in clean task-scoped environments. If one task could leave files, processes, or state behind for the next task, accuracy numbers would reflect leakage rather than capability. AlphaDiana provides task-scoped runtimes for supported harness paths and records the isolation mode that was actually realized.

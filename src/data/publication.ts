@@ -10,8 +10,7 @@ export const paperBibtex = `@article{zhou2026alphadiana,
   year = {2026}
 }`;
 
-// Product wording and examples follow the development README checked on 25 October 2026.
-// Citation author order follows arXiv v1 and the PDF title page, which differ from that README.
-export const readmeUrl = 'https://github.com/AndrewZhou924/AlphaDiana-dev/blob/5721533be9c1d66a2e37c6dadc99b0c6ce284c90/README.md';
-export const codeUrl = 'https://github.com/AndrewZhou924/AlphaDiana-dev';
+// Product wording and citation follow the public release README.
+export const readmeUrl = "https://github.com/tmlr-group/AlphaDiana/blob/9eaeaf639e9a77db56d2ca398fabeaa47046cdba/README.md";
+export const codeUrl = "https://github.com/tmlr-group/AlphaDiana";
 export const productTagline = 'A Measurement System for Agents in Verifiable Reasoning Tasks';
