@@ -2,9 +2,9 @@
 const markup = `<div class="read-progress" id="read-progress" aria-hidden="true"></div>
   <div class="suite-bar">
     <div class="suite-bar-inner">
-      <div class="suite-brand">TMLR Group · Alpha research suite</div>
+      <div class="suite-brand">TMLR Group · The Alpha Systems</div>
       <div class="suite-links">
-        <a class="suite-link " href="https://alphaapollo.org/" target="_blank" rel="noopener"><span class="dot dot-apollo"></span>AlphaApollo · Execute</a>
+        <a class="suite-link " href="https://alphaapollo.org/" target="_blank" rel="noopener"><span class="dot dot-apollo"></span>AlphaApollo · Solve</a>
         <a class="suite-link is-active" href="https://alphadiana.org/" target="_blank" rel="noopener"><span class="dot dot-diana"></span>AlphaDiana · Measure</a>
         <a class="suite-link " href="https://alphahebe.org/" target="_blank" rel="noopener"><span class="dot dot-hebe"></span>AlphaHebe · Optimize</a>
       </div>
@@ -27,7 +27,6 @@ const markup = `<div class="read-progress" id="read-progress" aria-hidden="true"
 
   <section class="hero" id="top">
     <div class="container hero-inner">
-      <div class="hero-eyebrow">Open measurement system · TMLR Group</div>
       <div class="hero-lockup"><svg class="hero-logo" viewBox="198 168 905 890" aria-hidden="true" focusable="false"><image href="/img/brand/blue-arrow-logo.svg" width="1254" height="1254" /></svg><span class="hero-wordmark">AlphaDiana</span></div>
       <h1 class="hero-title">A measurement system for agents in verifiable reasoning tasks.</h1>
       <p class="hero-abstract">
@@ -39,7 +38,7 @@ const markup = `<div class="read-progress" id="read-progress" aria-hidden="true"
         <a class="btn-secondary" href="https://github.com/tmlr-group/AlphaDiana/blob/9eaeaf639e9a77db56d2ca398fabeaa47046cdba/docs/README.md" target="_blank" rel="noopener">Documentation</a>
         <a class="btn-secondary" href="#citation">BibTeX</a>
       </div>
-      <div class="triad-bar" aria-label="Alpha research suite"><a class="triad-item" href="https://alphaapollo.org/" target="_blank" rel="noopener"><div class="triad-top"><svg class="triad-logo" viewBox="50 148 1155 930" aria-hidden="true" focusable="false"><image href="/img/brand/red-a-logo.svg" width="1254" height="1254" /></svg><div><span class="triad-step">01 · Execute</span><strong class="triad-name">AlphaApollo</strong></div></div><span class="triad-desc">Deep agentic reasoning across domains</span></a><a class="triad-item is-active" href="https://alphadiana.org/" target="_blank" rel="noopener"><div class="triad-top"><svg class="triad-logo" viewBox="198 168 905 890" aria-hidden="true" focusable="false"><image href="/img/brand/blue-arrow-logo.svg" width="1254" height="1254" /></svg><div><span class="triad-step">02 · Measure</span><strong class="triad-name">AlphaDiana</strong></div></div><span class="triad-desc">Verifiable benchmarking & trace analysis</span></a><a class="triad-item" href="https://alphahebe.org/" target="_blank" rel="noopener"><div class="triad-top"><svg class="triad-logo" viewBox="260 175 745 890" aria-hidden="true" focusable="false"><image href="/img/brand/green-h-logo.svg" width="1254" height="1254" /></svg><div><span class="triad-step">03 · Optimize</span><strong class="triad-name">AlphaHebe</strong></div></div><span class="triad-desc">Harness & model optimization from feedback</span></a></div>
+      <div class="triad-bar" aria-label="The Alpha Systems"><a class="triad-item" href="https://alphaapollo.org/" target="_blank" rel="noopener"><div class="triad-top"><svg class="triad-logo" viewBox="50 148 1155 930" aria-hidden="true" focusable="false"><image href="/img/brand/red-a-logo.svg" width="1254" height="1254" /></svg><div><span class="triad-step">01 · Solve</span><strong class="triad-name">AlphaApollo</strong></div></div><span class="triad-desc">Deep agentic reasoning across domains</span></a><a class="triad-item is-active" href="https://alphadiana.org/" target="_blank" rel="noopener"><div class="triad-top"><svg class="triad-logo" viewBox="198 168 905 890" aria-hidden="true" focusable="false"><image href="/img/brand/blue-arrow-logo.svg" width="1254" height="1254" /></svg><div><span class="triad-step">02 · Measure</span><strong class="triad-name">AlphaDiana</strong></div></div><span class="triad-desc">Verifiable benchmarking & trace analysis</span></a><a class="triad-item" href="https://alphahebe.org/" target="_blank" rel="noopener"><div class="triad-top"><svg class="triad-logo" viewBox="260 175 745 890" aria-hidden="true" focusable="false"><image href="/img/brand/green-h-logo.svg" width="1254" height="1254" /></svg><div><span class="triad-step">03 · Optimize</span><strong class="triad-name">AlphaHebe</strong></div></div><span class="triad-desc">Harness & model optimization from feedback</span></a></div>
     </div>
   </section>
 
@@ -505,7 +504,7 @@ extensions/                # Optional Bio (alphadiana-bio) and Robotics (alphadi
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div class="footer-suite"><span class="footer-label">Alpha research suite:</span><a href="https://alphaapollo.org/" target="_blank" rel="noopener">AlphaApollo</a><strong>AlphaDiana</strong><a href="https://alphahebe.org/" target="_blank" rel="noopener">AlphaHebe</a></div>
+      <div class="footer-suite"><span class="footer-label">The Alpha Systems:</span><a href="https://alphaapollo.org/" target="_blank" rel="noopener">AlphaApollo</a><strong>AlphaDiana</strong><a href="https://alphahebe.org/" target="_blank" rel="noopener">AlphaHebe</a></div>
       <div class="footer-links"><a href="https://github.com/tmlr-group/AlphaDiana" target="_blank" rel="noopener">GitHub</a><a href="https://github.com/tmlr-group/AlphaDiana/blob/9eaeaf639e9a77db56d2ca398fabeaa47046cdba/docs/README.md" target="_blank" rel="noopener">Documentation</a><a href="https://arxiv.org/abs/2610.20675" target="_blank" rel="noopener">Paper</a><a href="#top">Back to top ↑</a></div>
     </div>
   </footer>

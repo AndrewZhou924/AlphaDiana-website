@@ -101,7 +101,7 @@ html:has(.optimized-home) { scroll-behavior: smooth; }
     .optimized-home .header-inner { height: 60px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
     .optimized-home .brand-home {
       display: inline-flex; align-items: center; gap: 10px;
-      color: var(--ink); font-weight: 700; font-size: 17px; letter-spacing: -0.02em;
+      color: var(--accent); font-weight: 700; font-size: 17px; letter-spacing: -0.02em;
     }
     .optimized-home .brand-home:hover { text-decoration: none; }
     .optimized-home .nav-logo { width: 26px; height: 26px; display: block; flex-shrink: 0; }
@@ -117,11 +117,6 @@ html:has(.optimized-home) { scroll-behavior: smooth; }
     /* Hero */
     .optimized-home .hero { padding: 52px 0 44px; background: var(--surface); border-bottom: 1px solid var(--border); }
     .optimized-home .hero-inner { text-align: center; }
-    .optimized-home .hero-eyebrow {
-      display: inline-block; font-size: 12px; font-weight: 600; letter-spacing: 0.01em; text-transform: none;
-      color: var(--accent); background: var(--accent-soft); border: 1px solid var(--accent-border);
-      padding: 4px 12px; border-radius: 999px; margin-bottom: 20px;
-    }
     .optimized-home .hero-lockup { display: flex; align-items: center; justify-content: center; gap: 16px; margin-bottom: 16px; }
     .optimized-home .hero-logo { width: 54px; height: 54px; display: block; flex-shrink: 0; }
     .optimized-home .hero-wordmark {
