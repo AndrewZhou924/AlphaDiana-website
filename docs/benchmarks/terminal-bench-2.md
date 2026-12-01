@@ -75,10 +75,9 @@ Passing evidence:
   artifacts/logs.
 - Audit: passed with five `clean` infrastructure rows.
 
-This supports recommending a larger overnight TerminalBench2 OpenCode Podman
-campaign. It does not prove Direct x TerminalBench2, OpenClaw/ZeroClaw
-TerminalBench2 Podman readiness, full-sweep readiness, Podman global default
-promotion, or any SWE-bench/MMMU-Pro status.
+This pilot covers OpenCode on the five listed TerminalBench2 tasks under
+Podman. Larger campaigns and other harness/runtime pairs require their own
+validation.
 
 OpenRouter/Qwen pilot status on April 19, 2026:
 

@@ -11,7 +11,7 @@ This page describes an earlier release. For current installation, APIs and examp
 # Quick Start
 
 :::note Compatible source revision
-These examples follow the finalized [README at `5721533`](https://github.com/AndrewZhou924/AlphaDiana-dev/blob/5721533be9c1d66a2e37c6dadc99b0c6ce284c90/README.md), checked on 25 October 2026. The public mirror still lacks the API factories and example YAML used here. Use the development checkout below; repository access is required.
+These archived examples target [development revision `5721533`](https://github.com/AndrewZhou924/AlphaDiana-dev/blob/5721533be9c1d66a2e37c6dadc99b0c6ce284c90/README.md). The checkout below requires access to that repository.
 :::
 
 

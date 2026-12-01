@@ -220,11 +220,12 @@
     }
   ],
   "editorial_overrides": [
-    "Onboarding follows the finalized README with compute/analyzer commands; DirectLLM remains a separate baseline tutorial.",
-    "Installation pins the development revision because the public mirror lacks the new API and example preset.",
-    "Published scores remain sourced from arXiv v1, not the stale upstream results page.",
+    "Onboarding examples retain development revision 5721533 and its compute/analyzer commands; DirectLLM has a separate baseline tutorial.",
+    "Archived installation and API examples retain their recorded development revision and link to current public release documentation.",
+    "Published scores are sourced from arXiv v1.",
     "Companion-specific training guides are excluded from public website documentation.",
-    "Dated validation notes remain historical, not new acceptance claims.",
+    "Validation notes identify the tested versions and runtime conditions.",
+    "User guides describe recorded runtime behavior and support coverage; run-progress timelines and local editing history are omitted.",
     "Paper-facing descriptions follow arXiv v1 Section 4 and Appendix D.4: memory is a published intervention; runtime scope names are distinguished from paper conditions. Citation author order follows arXiv rather than the README. See PAPER-CONTENT-AUDIT.md."
   ]
 }

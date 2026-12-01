@@ -329,21 +329,9 @@ Observed current behavior:
   workaround evidence only; rerun MMMU-Pro on current main to refresh
   benchmark-specific support evidence
 
-Early full-run follow-up on the same provider:
-
-- `full_20260422_openrouter_nemotron_nano_12b_v2_vl_mmmu_pro_{directllm,openclaw,opencode,zeroclaw}_r1`
-  were all launched on the checked-in full configs
-- by the `2026-04-22 17:15 +0800` snapshot, all four were still in the loader
-  preload phase described above, so no task JSON had appeared yet
-- later the same day, `..._openclaw_r1` and `..._zeroclaw_r1` did start
-  writing task JSONs after the preload cleared
-- `openclaw` still shows the usual first-attempt empty-body retry and can
-  preserve free-form answers or `metadata.partial_reasoning_only=true` on some
-  MMMU-Pro rows
-- historical `zeroclaw` results from that run family still reflect the older
-  `rock-proxy-fallback-no-tools` workaround; current main now uses the same
-  single sandbox CLI transport re-proved on HLE in
-  `smoke_20260422_zeroclaw_cli_sandbox_hle53_nemotron_vl_t1`
+OpenClaw task records can include free-form predictions or
+`metadata.partial_reasoning_only=true` on some MMMU-Pro rows. Inspect the saved
+predictions and execution status separately when assessing output quality.
 
 ## Result Locations
 

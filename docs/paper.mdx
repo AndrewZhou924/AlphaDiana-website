@@ -3,21 +3,15 @@ sidebar_position: 2
 title: Paper and published results
 ---
 
-:::note Archived website guide
-This page describes an earlier release. For current installation, APIs and examples, use the [release documentation](https://github.com/tmlr-group/AlphaDiana/blob/9eaeaf639e9a77db56d2ca398fabeaa47046cdba/docs/README.md).
-:::
-
-
-
 import { paperBibtex } from '@site/src/data/publication';
 
 # Paper and published results
 
 **AlphaDiana: A Measurement System for Agents in Verifiable Reasoning Tasks** was published on arXiv on 14 October 2026.
 
-[Read the paper](https://arxiv.org/abs/2610.20675) · [PDF](https://arxiv.org/pdf/2610.20675) · [Code and latest README](https://github.com/AndrewZhou924/AlphaDiana-dev)
+[Read the paper](https://arxiv.org/abs/2610.20675) · [PDF](https://arxiv.org/pdf/2610.20675) · [Code and latest README](https://github.com/tmlr-group/AlphaDiana)
 
-The results on this website follow **arXiv:2610.20675v1**: Figure 5 for macro scores, Section 4 and Appendix D for component interventions, and Appendices B.1, B.2, and C.5 for settings and resource accounting. They are published study results, not scores from the quick-start example or local recovery runs.
+The results on this website follow **arXiv:2610.20675v1**: Figure 5 for macro scores, Section 4 and Appendix D for component interventions, and Appendices B.1, B.2, and C.5 for settings and resource accounting.
 
 ## What the study measures
 
@@ -54,7 +48,7 @@ Values are percentages. Interactive evaluation and runtime failures count as uns
 - **Time limits:** a 9,300-second controller or request cap; OpenClaw also has a 9,000-second stream-total cap. ZeroClaw allows 100 tool iterations per run and 200 actions per hour.
 - **Default harness conditions:** native prompts and tools, without added skill libraries or instructions to use memory. Native memory remains available.
 
-The README quick start, checked on 25 October 2026, runs OpenCode on three AIME tasks with one sample per task and no task retries. It is an onboarding example, not the AIME protocol above; use the paper settings explicitly for a reproduction.
+The README onboarding example runs OpenCode on three AIME tasks with one sample per task and no task retries. Use the paper settings above for an AIME reproduction.
 
 These limits do not equalize total computation: a harness can make several model calls. The paper's settings are an experimental protocol, not a claim about the defaults of every downloadable configuration.
 
@@ -72,7 +66,7 @@ Figures 13–14 and Appendix D.4 evaluate Qwen3.5-27B on AIME 26 with OpenCode, 
 | Cross-Task | Memory across Tasks 1–30 in each of four separate sequential runs; no sharing between runs |
 | Cross-Dataset | Memory collected on AIME 25 and frozen before AIME 26; no updates on the target tasks |
 
-Raw interaction histories and workspace files reset between attempts. Default Harness clears memory between attempts and does not explicitly instruct memory use. Relative to that default, the three memory conditions in Figure 13 improve OpenCode and reduce OpenClaw and ZeroClaw accuracy; all nine remain below Direct's 89.2% Avg@4. This is not a general claim that memory helps or hurts every agent.
+Raw interaction histories and workspace files reset between attempts. Default Harness clears memory between attempts and does not explicitly instruct memory use. Relative to that default, the three memory conditions in Figure 13 improve OpenCode and reduce OpenClaw and ZeroClaw accuracy; all nine remain below Direct's 89.2% Avg@4.
 
 The comparison combines memory instructions with persistence. OpenCode includes prior solutions in prompts; OpenClaw and ZeroClaw retrieve summaries. Retrieval, prompt length, and control loops differ, so the study does not isolate the cause of the score differences. Cross-Rollout attempts can reuse earlier solutions and are dependent; Cross-Task running accuracy also changes with task difficulty. See [Evaluation Axes](/docs/concepts/evaluation-axes) for the distinction between paper conditions and runtime configuration keys.
 

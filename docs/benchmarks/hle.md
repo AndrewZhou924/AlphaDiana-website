@@ -126,12 +126,11 @@ used the real image-backed row `hle_53`, logged one initial empty-body
 `http proxy failed`, retried automatically, and then wrote a normal scored task
 record.
 
-Early same-day full-run caveat on the same provider:
-`full_20260422_openrouter_nemotron_nano_12b_v2_vl_hle_openclaw_r1` is
-advancing, but several early text-only rows preserved
-`metadata.partial_reasoning_only=true` or other free-form predictions instead
-of a clean option letter. Treat that as current model/harness quality drift,
-not as a silent-runner failure.
+In the text-only rows from
+`full_20260422_openrouter_nemotron_nano_12b_v2_vl_hle_openclaw_r1`, some
+task records had `metadata.partial_reasoning_only=true` or free-form predictions
+instead of a clean option letter. Inspect the saved predictions and execution
+status separately when assessing model/harness output quality.
 
 ## ZeroClaw
 
